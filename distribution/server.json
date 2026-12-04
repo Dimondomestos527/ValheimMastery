@@ -2,31 +2,27 @@
   "schema": 1,
   "product": "ValheimMastery",
   "variant": "Server",
-  "version": "1.4.123-magic100-torba-r5-20261118",
-  "archive": "server-1.4.123-magic100-torba-r5-20261118.zip",
-  "archive_sha256": "64f8cfc0e9a9601a876ca5948cc3b963c320838dd2c165680573c80229b248ee",
+  "version": "1.4.123-final-1032-aspect-frame-20261204",
+  "plugin_version": "1.4.123",
+  "channel": "Release",
+  "game_version": "1.0.32",
+  "archive": "server-1.4.123-final-1032-aspect-frame-20261204.zip",
+  "archive_sha256": "b5498e5340f9bc6f24ccd5c10cc9761cc7ab814d56608f43b5e1dcffd2f54a80",
   "files": [
     {
       "path": "ValheimMastery.dll",
-      "size": 28386304,
-      "sha256": "4f17818355556c526a199ee29f7a0ee34803983297787c050d27b22f541eeff4"
+      "size": 35157504,
+      "sha256": "b2d9e40c65f38e549523d9224fadd4c6e3b7d953be15b2c1e6c2d18b055d635f"
     }
   ],
-  "plugin_version": "1.4.123",
-  "channel": "Release",
+  "validation": "PAIRED_STATIC_AND_ACTUAL_AWAKE_PATCHALL_NO_WORLD_PASS;GAMEPLAY_MP_UNRUN;TEST_DIAGNOSTICS_ENABLED",
   "requires_paired_client_server": true,
-  "network_wire_identity": "1.4.123+rpc-20261116-magic100-v34",
-  "validation": "FOUR_NATIVE_ROLE_BUILDS_PASS;SCOPED_BINARY_SOURCE_RESOURCE_CHECKS_PASS;HUMAN_AUTHORIZED_RELEASE;LIVE_RETEST_REQUIRED",
+  "network_wire_identity": "1.4.123+rpc-20261203-freeforge",
   "known_issues": [
-    "Central reserve debit attempts and Torba cargo handoff passed focused controlled and source/binary checks; actual gameplay retest remains required.",
-    "Blood spells cannot spend reserve; each elemental reserve debit gets its own25percent attempt. No FPS improvement or complete LIVE acceptance is claimed.",
-    "Previously unresolved first100 image/raven issue is not addressed. Axes rework is not included."
-  ],
-  "source_gate_sha256": "f46e157cb9197b9668a235010474ea7e19fb2916c8d767091e70a216abbc5749",
-  "owner_manifest_sha256": "c2ae12114908a9b7aab827b2e3a9835d77fbf89677ae81f456cc6597b5a39f58",
-  "temporary_support_containment_registered": false,
-  "diagnostic_probe_included": false,
-  "installer_core_sha256": "9be18c718ff0726e1f99b73dd3699895527b4fcba46693c05b9136e57a7fabef",
-  "test_diagnostics_included": false,
-  "debug_commands_registered": false
+    "Test diagnostics remain enabled. This is not a production-validated build.",
+    "Crossbow100 visual and audio issues remain deferred.",
+    "Gameplay, multiplayer and the personal Crafting compensation outcome are not verified by the no-world startup check.",
+    "The old Spear behavior is unchanged. No new automatic Atgeir replay is included.",
+    "Update both roles together. The previous wire identity is not compatible."
+  ]
 }
